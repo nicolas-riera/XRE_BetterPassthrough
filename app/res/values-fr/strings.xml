@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="m0">Stock</string><string name="d0">La passthrough HTC, sans modification.</string>
+    <string name="m1">Infrarouge</string><string name="d1">Noir et blanc avec les quatre caméras de tracking et leur profondeur stéréo. Idéal en faible lumière.</string>
+    <string name="m2">Couleur + profondeur IR</string><string name="d2">La caméra couleur, sur la profondeur mesurée par les caméras infrarouges.</string>
+    <string name="night">Vision nocturne</string><string name="nightd">Quand il fait trop sombre, allume le projecteur infrarouge tant que la passthrough est affichée, pour voir ses mains et ce qui est proche.</string>
+    <string name="gain">Luminosité infrarouge : %d %%</string>
+    <string name="ok">Module actif</string><string name="reboot">Redémarre le casque pour terminer l\'installation.</string>
+    <string name="noroot">Pas d\'accès root : autorise l\'appli dans Magisk, puis touche ici.</string>
+    <string name="nomodule">Le module Magisk n\'est pas installé.</string>
+    <string name="incompat">Version du système non prise en charge : la passthrough stock est utilisée.</string>
+    <string name="safety">Arrêt de sécurité après plusieurs redémarrages : la passthrough stock est utilisée.</string>
+    <string name="cut">Le projecteur infrarouge a été coupé par sa protection : redémarre le casque pour le rétablir.</string>
+</resources>

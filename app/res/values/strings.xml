@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app">Better Passthrough</string>
+    <string name="m0">Stock</string><string name="d0">HTC\'s passthrough, untouched.</string>
+    <string name="m1">Infrared</string><string name="d1">Black and white from the four tracking cameras, with stereo depth. Best in low light.</string>
+    <string name="m2">Colour + IR depth</string><string name="d2">The colour camera on the depth measured by the infrared cameras.</string>
+    <string name="night">Night vision</string><string name="nightd">When it is too dark, lights the infrared projector while the passthrough is shown, to see hands and nearby things.</string>
+    <string name="gain">Infrared brightness: %d %%</string>
+    <string name="ok">Module active</string><string name="reboot">Restart the headset to finish the installation.</string>
+    <string name="noroot">No root access: allow this app in Magisk, then tap here.</string>
+    <string name="nomodule">The Magisk module is not installed.</string>
+    <string name="incompat">This system version is not supported: the stock passthrough is in use.</string>
+    <string name="safety">Safety stop after repeated restarts: the stock passthrough is in use.</string>
+    <string name="working">…</string>
+    <string name="cut">The infrared projector was cut by its protection: restart the headset to get it back.</string>
+</resources>

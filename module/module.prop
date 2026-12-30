@@ -1,0 +1,6 @@
+id=xre_better_passthrough
+name=XRE Better Passthrough
+version=v0.9
+versionCode=9
+author=XRE
+description=Passthrough modes for the VIVE XR Elite (build 13028): stock, infrared cameras with stereo depth, colour with infrared depth.
